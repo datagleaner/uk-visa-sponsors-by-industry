@@ -23,7 +23,7 @@ Counts and free samples built from the Home Office register of licensed sponsors
 | Other services | 2,983 | 37 |
 | Finance and insurance | 2,964 | 47 |
 | Transport and storage | 2,364 | 53 |
-| Education | 2,334 | 46 |
+| Education | 2,334 | 45 |
 | Real estate | 1,969 | 38 |
 | Arts, sport and recreation | 1,363 | 28 |
 | Agriculture, forestry and fishing | 547 | 12 |
